@@ -1,0 +1,26 @@
+{
+  "name": "github-stats-cards",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JHebenstreit48/GitHub-Stats-Cards.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/JHebenstreit48/GitHub-Stats-Cards/issues"
+  },
+  "homepage": "https://github.com/JHebenstreit48/GitHub-Stats-Cards#readme",
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "@vercel/node": "^5.5.16",
+    "typescript": "^5.9.3"
+  }
+}
