@@ -20,7 +20,7 @@
   "homepage": "https://github.com/JHebenstreit48/GitHub-Stats-Cards#readme",
   "devDependencies": {
     "@types/node": "^25.0.3",
-    "@vercel/node": "^5.5.16",
+    "@vercel/node": "^5.5.23",
     "typescript": "^5.9.3"
   }
 }
